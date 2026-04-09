@@ -1,0 +1,242 @@
+.banner_section {
+    // background-image: url(/src/assets/img/about_banner.png);
+    height: 75vh;
+    min-height: 450px;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    object-fit: cover;
+
+    .banner_content {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding-top: 5%;
+        height: 100%;
+
+        h1 {
+            color: #fff;
+            text-align: center;
+            font-size: 80px;
+        }
+
+    }
+}
+
+.contact-section {
+    .contact_header {
+        h1 {
+            font-size: 50px;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-family: 'Roboto';
+            font-size: 16px;
+            color: #011334;
+        }
+    }
+
+    .contact_detail {
+        margin-top: 30px;
+
+        .contact_cntent {
+            display: flex;
+            gap: 18px;
+            margin-bottom: 10px;
+
+            img {
+                width: 27px;
+                height: 36px;
+            }
+
+            p {
+                font-family: 'Roboto';
+                font-size: 20px;
+                font-weight: 500;
+                margin-top: 8px;
+            }
+        }
+    }
+
+    .right_slide {
+        // padding: 24px;
+        width: 100%;
+        border-radius: 22px;
+        border: 2px solid #BDBDBDBD;
+        box-shadow: 2px 2px 20px #00000033;
+        transition: box-shadow .3s ease-in-out;
+
+        &:hover {
+            box-shadow: 2px 2px 20px #00000048;
+        }
+
+        .form-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px; // Adjust the gap between fields if needed
+
+            .form-item {
+                flex: 1; // Make the form items take equal space
+                min-width: calc(50% - 8px); // Ensure the items are 50% width minus half the gap
+
+                .input-label {
+                    font-size: 16px;
+                    color: black;
+                    display: inline-block;
+                    margin-bottom: 5px;
+                }
+
+                .red-asterisk {
+                    color: red;
+                    margin-left: 5px;
+                }
+            }
+        }
+    }
+
+    .ant-form {
+        padding: 20px;
+    }
+
+
+    .ant-input {
+        border: 3px solid #BDBDBDBD;
+
+        &:focus,
+        &:hover {
+            border-color: #9C6644;
+            outline: none;
+        }
+    }
+
+    .message_box {
+        height: 160px;
+    }
+
+    .ant-btn {
+        background-color: #9C6644;
+        height: 60px;
+
+        &:hover {
+            background-color: darken(#9c6644, 10%) !important;
+        }
+
+        width: 100%;
+
+        span {
+            color: #fff;
+            font-family: 'Roboto';
+            font-size: 20px;
+            font-weight: 500;
+
+        }
+    }
+
+    .ant-form-item-control-input-content {
+        // display: flex;
+        // justify-content: center;
+
+    }
+}
+
+.faq_section {
+    padding-block: 80px;
+
+    .faq_headder {
+        text-align: center;
+
+        h1 {
+            font-size: 70px;
+        }
+    }
+
+    .faq_collapse {
+        padding: 50px 200px;
+    }
+
+    .ant-collapse {
+        border: none;
+    }
+
+    .ant-collapse>.ant-collapse-item>.ant-collapse-header {
+        padding: 30px 16px !important;
+        background: #fff;
+    }
+
+    .ant-collapse-content-box {
+        p {
+            font-size: 16px;
+            font-weight: bold;
+            margin-left: 20px;
+        }
+    }
+
+    .ant-collapse-header-text {
+        color: #000;
+        font-family: 'Roboto';
+        font-size: 22px;
+        font-weight: 700;
+        line-height: normal;
+    }
+
+    .ant-collapse-content-box {
+        padding-block: 40px !important;
+    }
+
+}
+
+
+
+
+
+    .faq_section .ant-collapse > .ant-collapse-item > .ant-collapse-header {
+    
+        padding: 16px 16px !important;
+        background:#FFF1E0;
+    }
+    .faq_section .ant-collapse-header-text {
+        color: #21272A;
+      font-size:16px;
+        line-height: normal;
+    }
+    .right_slide {
+        // padding: 24px;
+        width: 100%;
+        border-radius: 22px;
+        border: 2px solid #BDBDBDBD;
+        box-shadow: 2px 2px 20px #00000033;
+        transition: box-shadow .3s ease-in-out;
+
+    &:hover {
+        box-shadow: 2px 2px 20px #00000048;
+    }
+
+    .form-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 16px; // Adjust the gap between fields if needed
+
+        .form-item {
+            flex: 1; // Make the form items take equal space
+            min-width: calc(50% - 8px); // Ensure the items are 50% width minus half the gap
+
+            .input-label {
+                font-size: 16px;
+                color: black;
+                display: inline-block;
+                margin-bottom: 5px;
+            }
+
+            .red-asterisk {
+                color: red;
+                margin-left: 5px;
+            }
+        }
+    }
+}
+
+
+
+

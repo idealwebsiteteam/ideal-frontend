@@ -1,0 +1,42 @@
+.product-thumbnail-slider {
+    .swiper-slide-thumb-active>div {
+        @apply border-brand-primary
+    }
+}
+
+.my-collapse {
+    .ant-collapse-header {
+        align-items: center !important;
+    }
+
+    .ant-collapse-expand-icon {
+        height: 100% !important;
+    }
+
+    .ant-collapse-item {
+        border-bottom: 1.5px solid #afafaf !important;
+        border-radius: 0px !important;
+    }
+}
+
+.tech-sacs {
+    ul {
+        list-style: outside !important;
+        padding-left: 20px !important;
+    }
+}
+
+.related-blogs-slider {
+    .swiper-pagination-bullet-active {
+        opacity: var(--swiper-pagination-bullet-opacity, 1) !important;
+        background: #575757 !important;
+        width: 40px;
+        border-radius: 5px;
+    }
+
+    .swiper-horizontal>.swiper-pagination-bullets,
+    .swiper-pagination-bullets.swiper-pagination-horizontal {
+        top: 5px;
+        position: relative !important;
+    }
+}

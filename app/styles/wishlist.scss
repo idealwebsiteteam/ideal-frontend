@@ -1,0 +1,98 @@
+.container {
+    width: 100%;
+    padding: 20px;
+  
+    .table {
+      width: 80%;
+      margin: auto
+    }
+  
+  }
+  
+  
+  
+  .ant-table-thead>tr>th {
+    // background-color: #f0f0f0;
+    text-align: center;
+  }
+  
+  .ant-table-tbody>tr>td {
+  
+    vertical-align: middle;
+  }
+  
+  .product-cell {
+    display: flex;
+    align-items: center;
+  
+    img {
+      width: 100px;
+      height: 100px;
+      margin-right: 12px;
+      border-radius: 6px;
+    }
+  }
+
+  .ant-table-tbody{
+    .ant-table-cell{
+      font-size: 18px;
+    }
+  }
+
+  
+  .stock-status {
+    color: green;
+    font-size: 18px;
+  }
+  
+  .action-buttons {
+    display: flex;
+  
+    gap: 10px;
+  
+    .ant-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: auto;
+      padding: 12px 20px;
+      font-size: 17px;
+      border-radius: 6px;
+    }
+    
+  
+    .add-to-cart-btn {
+      background: #9C6644;
+  
+      span {
+        color: #ffff !important;
+      }
+    }
+  
+    .add-to-cart-btn:hover {
+      background: #9C6644 !important;
+    }
+
+    .anticon {
+      font-size: 20px !important;
+      color: rgb(223, 34, 13);
+    }
+  }
+  
+  .wishlist_bread {
+    margin-top: 145px;
+  }
+  
+  .wishlist_main {
+    padding-block: 100px;
+  
+    
+    
+
+  
+    .ant-table-thead {
+      th {
+        background-color: #F2F4F5;
+      }
+    }
+  }

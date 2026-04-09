@@ -1,0 +1,283 @@
+@import url('https://fonts.googleapis.com/css2?family=Marcellus&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Marck+Script&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 0, 0, 0;
+  --background-start-rgb: 214, 219, 220;
+  --background-end-rgb: 255, 255, 255;
+}
+
+@font-face {
+  font-family: lufga;
+  src: url("/font/lufga/LufgaRegular.ttf");
+}
+
+
+
+
+p,
+a,
+li,
+div,
+ul,
+span {
+  font-family: "Poppins", serif;
+  // font-weight: 400;
+  // font-style: normal;
+}
+
+.lufga-font {
+  font-family: "Poppins", serif !important;
+
+  span {
+    font-family: "Poppins", serif !important;
+  }
+}
+
+
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.font-heading {
+  font-family: "Marcellus", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+
+  span {
+    font-family: "Marcellus", sans-serif;
+  }
+}
+
+.font-passion {
+  font-family: "Passion One", sans-serif !important;
+}
+
+img {
+  max-width: 100%;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+/* width */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 5px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  box-shadow: inset 0 0 5px grey;
+  border-radius: 10px;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: rgb(112, 112, 112);
+  border-radius: 10px;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: #3d3d3d;
+}
+
+
+.invisibleScrollBar {
+  ::-webkit-scrollbar-track {
+    box-shadow: inset 0 0 5px rgba(167, 167, 167, 0);
+    border-radius: 10px;
+  }
+
+  /* Handle */
+  ::-webkit-scrollbar-thumb {
+    background: rgba(112, 112, 112, 0.25);
+    border-radius: 10px;
+  }
+
+  /* Handle on hover */
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(112, 112, 112, 0.25);
+  }
+
+}
+
+
+.marck-script-regular {
+  font-family: "Marck Script", serif !important;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.instagram-section {
+  margin-top: 100px;
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+  margin-bottom: 100px;
+
+  h2 {
+    // margin-bottom: calc(18px + 2vw);
+    font-size: 44px;
+    color: #333;
+  }
+
+  .instagram-images {
+    display: flex;
+    justify-content: space-between;
+
+
+    img {
+      width: 435px;
+      height: 500px;
+      object-fit: cover;
+      border-radius: 5px;
+    }
+  }
+}
+
+.btn_one {
+  font-family: "Marcellus", sans-serif;
+  @apply px-10 py-3.5 bg-[#9C664480] hover:bg-[#7a4e33] border border-[#9C6644] backdrop-blur-md text-white rounded-full text-base cursor-pointer transition-all duration-300 ease-in-out flex items-center gap-4 active:scale-[0.92] sm:text-xl sm:px-8 sm:py-3 md:text-2xl md:px-10 md:py-3.5
+}
+
+.scrollable-text {
+  @apply text-[calc(16px_+_0.5vw)] xl:text-2xl
+}
+
+.main-heading {
+  font-size: calc(3vw + 24px);
+  font-weight: 300;
+  @apply xl:text-7xl;
+
+  &.mid {
+    font-size: calc(2.5vw + 20px);
+    line-height: 100%;
+    font-weight: 300;
+    @apply xl:text-5xl;
+  }
+
+  // @media (min-width: 640px) {
+  //   font-size: 42px;
+  // }
+
+  // @media (min-width: 768px) {
+  //   font-size: 52px;
+  // }
+
+  // @media (min-width: 1024px) {
+  //   font-size: 62px;
+  // }
+
+  // @media (min-width: 1280px) {
+  //   font-size: 90px;
+  // }
+}
+
+.marquee {
+  position: relative;
+  width: 100vw;
+  max-width: 100%;
+  height: 206px;
+  overflow-x: hidden;
+}
+
+.track {
+  position: absolute;
+  top: 30%;
+  white-space: nowrap;
+}
+
+.track>h4 {
+  font-size: 12rem;
+  color: #9c6644;
+  font-weight: bold;
+}
+
+// modal
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  background: rgba(0, 0, 0, 0.14);
+}
+
+.modal_wrapper {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: #252321;
+}
+
+.heroVideo-c {
+  &::after {
+    content: '';
+    position: absolute;
+    z-index: 1;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+  }
+}
+
+.ant-table-cell {
+  font-size: 16px;
+}
+
+
+.rotating-curved-text {
+  -webkit-animation: spin 8s linear infinite;
+  -moz-animation: spin 8s linear infinite;
+  animation: spin 8s linear infinite;
+}
+
+@-moz-keyframes spin {
+  100% {
+    -moz-transform: rotate(360deg);
+  }
+}
+
+@-webkit-keyframes spin {
+  100% {
+    -webkit-transform: rotate(360deg);
+  }
+}
+
+@keyframes spin {
+  100% {
+    -webkit-transform: rotate(360deg);
+    transform: rotate(360deg);
+  }
+}
+
+.blog-css {
+  h1 {
+    @apply text-xl md:text-2xl xl:text-3xl my-8 md:my-12
+  }
+
+  h2 {
+    @apply text-lg md:text-xl xl:text-2xl my-8 md:my-12
+  }
+
+  // ol, ul{
+  //   @apply mb-6 lg:mb-12
+  // }
+  ol {
+    list-style: lower-alpha;
+  }
+
+  ul {
+    list-style: circle;
+  }
+}

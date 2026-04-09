@@ -1,0 +1,279 @@
+.signin-container {
+
+    .signin-box {
+        background: #fff;
+        border-radius: 10px;
+        box-shadow: 0px 10px 15px -3px rgba(0, 0, 0, 0.1);
+        text-align: center;
+
+        .ant-tabs-nav-wrap {
+            width: 100%;
+
+            .ant-tabs-nav-list {
+                width: 100%;
+
+                .ant-tabs-tab {
+                    width: 100%;
+                    padding-inline: 24px;
+                    justify-content: center;
+
+                    .ant-tabs-tab-btn {
+                        font-size: 20px;
+                        text-align: center;
+                    }
+                }
+            }
+        }
+
+        label {
+            font-size: 18px;
+        }
+
+
+        input {
+            height: 54px;
+            border-radius: 4px;
+            border-color: #c2c2c2;
+        }
+
+        .ant-input-password {
+            height: auto;
+            padding-block: 0;
+            border-radius: 4px;
+            border-color: #c2c2c2;
+        }
+
+        .ant-btn {
+            border: none !important;
+            box-shadow: none;
+            padding: 15px;
+            font-size: 19px;
+            border-radius: 4px;
+            height: auto;
+        }
+
+        .ant-tabs-content-holder {
+            padding: 30px;
+        }
+
+        .signin-header {
+            display: flex;
+            justify-content: space-between;
+            border-bottom: 1px solid #ccc;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+
+            h2 {
+                cursor: pointer;
+                flex: 1;
+                margin: 0;
+                padding: 10px;
+                color: #6c757d;
+                transition: color 0.3s;
+
+                &:hover,
+                &.active {
+                    color: #007bff;
+                }
+            }
+        }
+
+        .signin-form {
+            .form-group {
+                margin-bottom: 15px;
+                text-align: left;
+
+                label {
+                    display: block;
+                    margin-bottom: 5px;
+                }
+
+                .form-control {
+                    width: calc(100% - 30px);
+                    padding: 10px;
+                    border: 1px solid #ccc;
+                    border-radius: 5px;
+                }
+
+                .error-message {
+                    color: red;
+                    font-size: 0.875rem;
+                }
+            }
+
+            .forgot-password {
+                display: block;
+                text-align: right;
+                color: #a0522d;
+                font-size: 16px;
+                text-decoration: none;
+                font-family: "Marcellus", sans-serif;
+            }
+
+            .signin-button {
+                background-color: #a0522d;
+                color: #fff;
+                border: none;
+                padding: 10px;
+                border-radius: 5px;
+                cursor: pointer;
+                margin-top: 10px;
+                width: 100%;
+                font-size: 1rem;
+            }
+
+            .or-divider {
+                margin: 20px 0;
+                color: #aaa;
+            }
+
+            .social-button {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                border: 1px solid #ccc;
+                padding: 10px;
+                border-radius: 5px;
+                cursor: pointer;
+                margin-top: 10px;
+                width: 100%;
+                font-size: 1rem;
+                background: #fff;
+
+                p {
+                    font-family: "Marcellus", serif;
+                    font-weight: 400;
+                    font-style: normal;
+                    text-align: center;
+                    color: #475156;
+
+                }
+
+                &.google-button {
+                    color: #ea4335;
+                }
+
+                &.apple-button {
+                    color: #000;
+                }
+            }
+        }
+    }
+
+    .text {
+        text-align: start;
+        padding: 10px 0;
+
+        a {
+            color: #9C6644;
+            text-decoration: none;
+        }
+    }
+}
+
+
+
+.google {
+    display: flex;
+    border: 1px solid #dbdbdb;
+    border-radius: 4px;
+    padding: 18px 12px;
+    margin: 10px 0;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.arrow {
+    display: flex;
+    justify-content: center;
+    background-color: #9C6644;
+
+    padding: 15px 10px;
+    margin: 10px 0;
+    font-size: 16px;
+    cursor: pointer;
+    text-align: center;
+
+    p {
+        margin-right: 10px;
+        color: #fff;
+        text-transform: capitalize;
+        font-weight: bold;
+    }
+
+    img {
+        margin-left: 10px;
+        width: 5px
+    }
+
+    .arrow_icon {
+        color: #fff;
+    }
+}
+
+.apple {
+    display: flex;
+    border: 1px solid #E4E7E9;
+    padding: 15px 10px;
+    margin: 10px 0;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.icon_image {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    left: 24px;
+}
+
+.checkbox {
+    display: flex;
+
+    span {
+        margin-bottom: 10px;
+    }
+
+    input[type="checkbox"] {
+        display: none;
+
+        &:checked+label {
+            background-color: #9C6644;
+            border-color: #9C6644;
+            margin-right: 10px !important;
+
+            &:after {
+                content: '';
+                display: block;
+                width: 6px;
+                height: 10px;
+                border: solid white;
+                border-width: 0 2px 2px 0;
+                transform: rotate(45deg);
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, -50%) rotate(45deg);
+            }
+        }
+
+    }
+
+    label {
+        width: 20px;
+        height: 20px;
+        border: 2px solid #9C6644;
+        border-radius: 4px;
+        display: inline-block;
+        position: relative;
+        cursor: pointer;
+    }
+
+    a {
+        color: #2DA5F3;
+    }
+
+    p {
+        margin-left: 10px;
+    }
+}

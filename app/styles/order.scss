@@ -1,0 +1,472 @@
+.checkout_main {
+    padding: 100px 175px;
+
+    .checkout_left {
+        h2 {
+            margin-bottom: 20px;
+        }
+    }
+
+    .form-inline {
+        display: flex;
+        flex-wrap: nowrap;
+        align-items: flex-start;
+    }
+
+    .form-item-inline {
+        margin-right: 16px;
+        flex: 1;
+    }
+
+    .form2h {
+        display: flex;
+        flex-wrap: nowrap;
+        align-items: flex-start;
+
+        .form-itemss {
+            margin-right: 16px;
+            flex: 1;
+
+            &:last-child {
+                margin-right: 0; // Remove margin from the last item
+            }
+        }
+
+        .ant-form-item-label {
+            width: 100%; // Ensure the label takes the full width
+        }
+
+        .brand-inputss {
+            width: 100%; // Ensure the input takes the full width
+        }
+    }
+
+    .payment_options{
+        .payment-options-form {
+            .payment-option-group {
+                margin-bottom: 24px;
+            }
+        
+            .payment-option-button {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                width: 150px;
+                height: 140px;
+                text-align: center;
+                padding: 10px;
+                cursor: pointer;
+                transition: background-color 0.3s;
+        
+                span {
+                    font-size: 16px;
+                    margin-bottom: 5px;
+                }
+        
+                div {
+                    font-size: 14px;
+                }
+                .ant-radio-wrapper .ant-radio-checked .ant-radio-inner {
+                    border-color: #FA8232;
+                    background-color: #FA8232;
+                }
+            }
+        
+            .ant-form-item {
+                margin-bottom: 24px;
+            }
+        
+            .card-details-space {
+                display: flex;  
+        
+                .ant-form-item {
+                    flex: 1;
+                    &:first-child {
+                        margin-right: 8px;
+                    }
+                }
+            }
+        
+            .ant-input-textarea {
+                min-height: 100px;
+            }
+        }
+    }        
+
+
+}
+
+//OrderSuccess CSS ////
+.orderSucess_section {
+    padding-block: 100px;
+
+    .orderSuccess_conatiner {
+        display: flex;
+        justify-content: center;
+    }
+
+    .ordrSucessheader {
+        text-align: center;
+
+        h2 {
+            font-family: 'Roboto';
+            font-size: 40px;
+            font-weight: 600;
+        }
+
+        p {
+            font-family: 'Roboto';
+            color: #5F6C72;
+            margin-top: 12px;
+        }
+    }
+
+    .order_btns {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        margin-top: 30px;
+
+        button {
+            display: flex;
+            padding: 12px 40px;
+            gap: 10px;
+            background-color: #fff;
+            border: 2px solid #9C6644;
+            cursor: pointer;
+
+            p {
+                margin-top: 5px;
+                font-size: 20px;
+                font-weight: bold;
+                color: #9C6644;
+
+            }
+
+
+        }
+
+        .custom_btn {
+            background-color: #9C6644;
+
+            p {
+                color: #fff;
+            }
+
+            &:hover {
+                background-color: darken(#9C6644, 10%);
+            }
+        }
+    }
+}
+
+///track order////
+.trackOrder_section {
+display: flex;
+justify-content: space-between;
+padding: 40px 170px;
+
+.section_one {
+    display: flex;
+
+    .trackorder_btn {
+        margin-left: 20px;
+        margin-top: 4px;
+
+        ul {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+
+    }
+
+    li {
+        display: flex;
+        list-style: none;
+        cursor: pointer;
+
+        p {
+            margin-left: 15px;
+        }
+    }
+}
+
+.sectwo_content {
+    display: flex;
+    gap: 18px;
+}
+}
+
+.trackOrder_container {
+    padding: 40px 180px;
+
+    .trck_headdder {
+        h1 {
+            font-size: 40px;
+            font-family: "Public Sans", sans-serif;
+        }
+
+        p {
+            color: #5F6C72;
+            margin-top: 20px;
+        }
+    }
+
+    .trck_cred {
+        display: flex;
+        justify-content: center;
+        margin-top: 40px;
+
+        .signin-form {
+            width: 100%;
+            /* Optional: Adjust form width */
+        }
+
+        .form-row {
+            display: flex;
+            justify-content: space-between;
+
+            /* Adjust spacing between form items */
+            .form-item {
+                flex: 1;
+                /* Adjust width of each form item */
+                margin-right: 10px;
+
+                /* Optional: Adjust spacing between form items */
+                &:last-child {
+                    margin-right: 0;
+                    /* Ensure no margin on last item */
+                }
+            }
+
+            .ant-input {
+                padding: 15px;
+
+                &:hover,
+                &:focus {
+                    border-color: #9C6644;
+                }
+            }
+
+            .ant-form-item-required {
+                font-family: "Marcellus", serif;
+                font-size: 20px;
+            }
+        }
+    }
+
+    .trck_info {
+        display: flex;
+        gap: 20px;
+
+        p {
+            color: #5F6C72;
+        }
+    }
+
+    .tracking_button {
+        padding-top: 40px;
+
+        .trck_btnnn {
+            display: flex;
+            gap: 10px;
+            background-color: #9C6644;
+            padding: 12px 25px;
+
+            p {
+                color: #fff;
+                font-family: "Public Sans", sans-serif;
+                font-size: 20px;
+                text-transform: capitalize;
+                margin-top: 5px;
+            }
+        }
+    }
+
+}
+
+
+///Order History ///
+
+.orderContent {
+    background-color: #FDFAE7;
+    border: 2px solid #FDFAE8;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 20px;
+
+    .orderLeft {
+        .ordr_para {
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        p {
+            font-family: 'Roboto';
+        }
+
+        display: flex;
+        flex-direction: column;
+
+        .orderDetaill {
+            display: flex;
+            gap: 20px;
+
+            p {
+                color: #475156;
+                text-transform: capitalize;
+            }
+        }
+    }
+
+    .orderRight {
+        p {
+            color: #9C6644;
+            margin-top: 16px;
+        }
+    }
+}
+
+.orderDetail_container {
+    padding: 12px 350px;
+
+    .ant-collapse {
+        border-radius: 0;
+        border: 2px solid #E4E7E9;
+    }
+
+    .ant-collapse-header-text {
+        font-family: 'Roboto';
+    }
+}
+
+.delExpectedTabs {
+    padding-block: 20px;
+    border-bottom: 1px solid #5F6C72;
+
+    .delExpected_header {
+        margin-bottom: 40px;
+
+        p {
+            font-family: 'Roboto';
+
+            span {
+                font-weight: 600;
+                font-family: 'Roboto';
+            }
+        }
+    }
+
+    .ant-steps-item-tail {
+        &::after {
+            background-color: #9C6644 !important;
+        }
+    }
+
+    .ant-steps-icon-dot {
+        background: #9C6644 !important;
+    }
+}
+
+.orderActivity_section {
+    padding-block: 50px;
+
+    h4 {
+        font-family: 'Roboto';
+        font-size: 20px;
+        font-weight: 500;
+    }
+
+    .ordrActive {
+        display: flex;
+        gap: 20px;
+        margin-bottom: 20px;
+
+        h4 {
+            font-size: 20px;
+            font-family: 'Roboto';
+            font-weight: bold
+        }
+
+        p {
+            color: #77878F;
+            font-size: 16px;
+            font-family: 'Roboto';
+        }
+    }
+}
+
+.product_content {
+    display: flex;
+    gap: 20px;
+
+    img {
+        width: 116px;
+        height: 81px;
+    }
+
+    h1 {
+        font-size: 30px;
+        margin-top: 11px;
+    }
+}
+
+.product_details {
+    padding: 35px 20px;
+
+    .detail_header {
+        font-family: 'Roboto';
+        font-size: 20px;
+        font-weight: bold;
+        margin-bottom: 10px;
+        color: #191C1F;
+    }
+
+    .shipping_details {
+        .reciever_details {
+            .reciver_name {
+                font-size: 20px;
+                font-weight: bold;
+                font-family: 'Roboto';
+                color: #191C1F;
+            }
+
+            p {
+                color: #5F6C72;
+                font-family: 'Roboto';
+                margin-bottom: 15px;
+            }
+
+            span {
+                font-weight: bold;
+            }
+        }
+    }
+
+    .ordr_notes {
+        .detail_header {
+            color: #191C1F;
+        }
+
+        p {
+            color: #5F6C72;
+            font-family: 'Roboto'
+        }
+    }
+}
+
+.ant-table-wrapper .ant-table-pagination.ant-pagination {
+    margin: 16px 0;
+    display: none;
+}
+
+.ant-table-wrapper .ant-table-tbody>tr>td {
+    font-size: 25px;
+}
+
+.ant-table-cell {
+    font-family: 'Roboto';
+    color: #475156;
+}

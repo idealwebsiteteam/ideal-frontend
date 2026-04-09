@@ -1,0 +1,54 @@
+.swiper-pagination {
+    position: relative !important;
+}
+
+.swiper-pagination-bullet-active {
+    opacity: var(--swiper-pagination-bullet-opacity, 1) !important;
+    background: #00000066 !important;
+    width: 40px !important;
+    border-radius: 5px !important;
+}
+
+.swiper-wrapper {
+    padding-bottom: 25px;
+}
+
+.banner_home {
+    .swiper-pagination-bullet-active {
+        opacity: var(--swiper-pagination-bullet-opacity, 1) !important;
+        background: #fff !important;
+        width: 40px;
+        border-radius: 5px;
+    }
+
+    .swiper-horizontal>.swiper-pagination-bullets,
+    .swiper-pagination-bullets.swiper-pagination-horizontal {
+        bottom: 20px;
+        position: absolute !important;
+    }
+
+    .swiper-wrapper {
+        padding-bottom: 0 !important;
+    }
+}
+
+.gallery_div {
+    .swiper-wrapper {
+        padding-bottom: 0 !important;
+    }
+}
+
+.phone_designaccordain {
+
+    .ant-collapse {
+        border-radius: 0 !important;
+    }
+
+    .ant-collapse>.ant-collapse-item>.ant-collapse-header {
+        flex-direction: row-reverse !important;
+        align-items: center !important;
+    }
+    .ant-collapse-header .ant-collapse-expand-icon {
+        padding-inline-end: 0 !important;
+    }
+}
